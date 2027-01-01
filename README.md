@@ -3,7 +3,7 @@
   
 **`ETHICAL HACKER` · `FRONTEND DEVELOPER` · `BACKEND DEVELOPER` · `FULL-STACK DEVELOPER`**
 </div>
-</br><img width="400" height="496" alt="9ROgOoMpSmC5UOtYjNTX4Q" src="https://github.com/user-attachments/assets/1291373b-1f2e-420a-bf49-b5f6d6112bb7" />
+</br>
 
 <img width="1000" height="250" alt="4iWYQdryQ8O5-d2TWxCHfQ" src="https://github.com/user-attachments/assets/16f03eda-8207-4351-b7f2-904748d24886" />
 
@@ -11,10 +11,22 @@
 <img src="https://komarev.com/ghpvc/?username=kiyoshi-enjo&label=PROFILE%20VIEWS&color=8a2be2&style=for-the-badge" alt="Profile Views" /> <a href="https://github.com/kiyoshi-enjo?tab=followers"> <img src="https://img.shields.io/github/followers/kiyoshi-enjo?style=for-the-badge&logo=github&logoColor=00f5ff&color=0d1117&labelColor=8a2be2" alt="Followers" /> </a> <a href="https://github.com/kiyoshi-enjo?tab=repositories"> <img src="https://img.shields.io/github/stars/kiyoshi-enjo?style=for-the-badge&logo=github&logoColor=ff2ee6&color=0d1117&labelColor=8a2be2" alt="Stars" /> <img src="https://img.shields.io/badge/Open%20Source-❤️-brightgreen?style=for-the-badge" alt="Open Source Love" /> </a></div><br/>
 </p>
 
-
 ## 📌 About Me
+
+<table>
+  <tr>
+    <td width="60%" valign="top">
+
 - I am passionate about cybersecurity and software development, with an interest in understanding digital systems, identifying security weaknesses, and building useful applications.
+
 - I enjoy exploring technology, improving my development skills, and contributing to the open-source ecosystem.
+
+    </td>
+    <td width="40%" align="center" valign="top">
+      <img width="300" height="296" alt="9ROgOoMpSmC5UOtYjNTX4Q" src="https://github.com/user-attachments/assets/dee2d6f7-1e26-4426-a463-6d1ce0a595a2" />
+    </td>
+  </tr>
+</table>
 
 ## ⚡ 🧠 My Focus Areas
 

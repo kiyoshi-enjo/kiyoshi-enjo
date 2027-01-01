@@ -3,7 +3,8 @@
   
 **`ETHICAL HACKER` · `FRONTEND DEVELOPER` · `BACKEND DEVELOPER` · `FULL-STACK DEVELOPER`**
 </div>
-</br>
+</br><img width="400" height="496" alt="9ROgOoMpSmC5UOtYjNTX4Q" src="https://github.com/user-attachments/assets/1291373b-1f2e-420a-bf49-b5f6d6112bb7" />
+
 <img width="1000" height="250" alt="4iWYQdryQ8O5-d2TWxCHfQ" src="https://github.com/user-attachments/assets/16f03eda-8207-4351-b7f2-904748d24886" />
 
 <p align="center">

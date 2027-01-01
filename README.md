@@ -127,7 +127,7 @@
     <td align="left" valign="middle" width="140">
       <a href="https://twitter.com/Kiyoshi_Enjo" target="_blank" title="X / Twitter"><img src="https://assets.streamlinehq.com/image/private/w_300,h_300,ar_1/f_auto/v1/icons/social-medias/x-twitter-logo-4x9ptijrdjch64mh4czlr.png/x-twitter-logo-top697n5ef8g4ua0vz2lu.png" width="72" height="72" alt="X / Twitter" /></a>
       <br><br>
-      <a href="mailto:kiyoshi.enjo@automicmail.io" target="_blank" title="Gmail"><img src="https://assets.streamlinehq.com/image/private/w_96,h_96,ar_1/f_auto/v1/icons/mailing-services/google-mail-z35dm3at9cfyyiqq3utrr.png/google-mail-aj3p0c2x2u9h17qne10j4.png" width="72" height="72" alt="Gmail" /></a>
+      <a href="mailto:kiyoshi.enjo@atomicmail.io" target="_blank" title="Gmail"><img src="https://assets.streamlinehq.com/image/private/w_96,h_96,ar_1/f_auto/v1/icons/mailing-services/google-mail-z35dm3at9cfyyiqq3utrr.png/google-mail-aj3p0c2x2u9h17qne10j4.png" width="72" height="72" alt="Gmail" /></a>
       <br><br>
       <a href="https://kiyoshi-portfolio.web.app/" target="_blank" title="Portfolio"><img src="https://assets.streamlinehq.com/image/private/w_96,h_96,ar_1/f_auto/v1/icons/video-games/ubisoft-hrje148pf94ujs3smu3zjb.png/ubisoft-dcdrzf93mi9zxqhb89z8k.png" width="72" height="72" alt="Portfolio" /></a>
     </td>

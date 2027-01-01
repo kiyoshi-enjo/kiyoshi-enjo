@@ -66,7 +66,7 @@
       </p>
     </td>
     <td width="40%" align="center" valign="top">
-      <img width="400" height="711" alt="Zvk5Hwq2SFmfKmPA3YpSiQ" src="https://github.com/user-attachments/assets/d20a5999-40f7-44dc-902f-9741b1a06b99" />
+      <img width="300" height="511" alt="Zvk5Hwq2SFmfKmPA3YpSiQ" src="https://github.com/user-attachments/assets/d20a5999-40f7-44dc-902f-9741b1a06b99" />
     </td>
   </tr>
 </table>

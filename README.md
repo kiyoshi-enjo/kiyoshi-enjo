@@ -120,7 +120,7 @@
   <tr>
     <td width="32%" align="left" valign="middle">
       <p align="left">
-        <a href="https://twitter.com/Kiy" target="_blank">
+        <a href="https://twitter.com/Kiyoshi_Enjo" target="_blank">
           <img width="88" src="https://img.shields.io/badge/X-0d1117?style=for-the-badge&logo=x&logoColor=fe428e" alt="X / Twitter" />
         </a>
         <br><br>

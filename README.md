@@ -30,29 +30,29 @@
 
 ## ⚡ 🧠 My Focus Areas
 
-<table>
+<table border="0" cellpadding="2" cellspacing="0">
   <tr>
     <td width="55%" valign="top">
-      <table>
+      <table border="0" cellpadding="2" cellspacing="0">
         <tr>
-          <td align="center">🛡️<br><b>Cybersecurity</b></td>
-          <td align="center">🔍<br><b>Security</b></td>
-          <td align="center">🔴<br><b>Offensive Security</b></td>
+          <td align="center" valign="bottom">🛡️<br><b>Cybersecurity</b></td>
+          <td align="center" valign="bottom">🔍<br><b>Security</b></td>
+          <td align="center" valign="bottom">🔴<br><b>Offensive Security</b></td>
         </tr>
         <tr>
-          <td align="center">Vulnerability<br>Assessments</td>
-          <td align="center">Reporting &<br>Remediation Guidance</td>
-          <td align="center">Penetration Testing<br>& Red Teaming</td>
+          <td align="center" valign="top">Vulnerability<br>Assessments</td>
+          <td align="center" valign="top">Reporting &amp;<br>Remediation Guidance</td>
+          <td align="center" valign="top">Penetration Testing<br>&amp; Red Teaming</td>
         </tr>
         <tr>
-          <td align="center">🌐<br><b>Frontend</b></td>
-          <td align="center">⚙️<br><b>Backend</b></td>
-          <td align="center">📱<br><b>Apps</b></td>
+          <td align="center" valign="bottom">🌐<br><b>Frontend</b></td>
+          <td align="center" valign="bottom">⚙️<br><b>Backend</b></td>
+          <td align="center" valign="bottom">📱<br><b>Apps</b></td>
         </tr>
         <tr>
-          <td align="center">Frontend<br>Development</td>
-          <td align="center">Backend<br>Development</td>
-          <td align="center">App<br>Development</td>
+          <td align="center" valign="top">Frontend<br>Development</td>
+          <td align="center" valign="top">Backend<br>Development</td>
+          <td align="center" valign="top">App<br>Development</td>
         </tr>
       </table>
     </td>
@@ -62,20 +62,25 @@
   </tr>
 </table>
 
-
 ## 📊 GitHub Stats & Trophies
 
-<table>
+<table border="0" cellpadding="6" cellspacing="0">
   <tr>
     <td width="60%" valign="top">
       <p align="center">
-        <a href="https://github.com/kiyoshi-enjo">
-          <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=kiyoshi-enjo&cache_seconds=7200&layout=compact&theme=radical&border_radius=10" alt="kiyoshi-enjo's GitHub Stats" />
+        <a href="https://github.com/kiyoshi-enjo" target="_blank">
+          <img width="420" src="https://github-readme-stats-eight-theta.vercel.app/api?username=kiyoshi-enjo&cache_seconds=7200&layout=compact&theme=radical&border_radius=10" alt="kiyoshi-enjo's GitHub Stats" />
         </a>
-        <img src="https://streak-stats.demolab.com/?user=kiyoshi-enjo&theme=radical&hide_border=true&cache_seconds=86400" alt="kiyoshi-enjo's GitHub Streak" width="49%" />
       </p>
       <p align="center">
-        <img src="https://trophy.ryglcloud.net/?username=kiyoshi-enjo&theme=radical&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Kiyoshi Enjo's GitHub Trophies" />
+        <a href="https://github.com/kiyoshi-enjo?tab=repositories" target="_blank">
+          <img width="420" src="https://streak-stats.demolab.com/?user=kiyoshi-enjo&theme=radical&hide_border=true&cache_seconds=86400" alt="kiyoshi-enjo's GitHub Streak" />
+        </a>
+      </p>
+      <p align="center">
+        <a href="https://github.com/kiyoshi-enjo" target="_blank">
+          <img width="420" src="https://trophy.ryglcloud.net/?username=kiyoshi-enjo&theme=radical&no-frame=true&no-bg=true&margin-w=4&margin-h=4&row=1&column=5&cache_seconds=86400" alt="Kiyoshi Enjo's GitHub Trophies" />
+        </a>
       </p>
     </td>
     <td width="40%" align="center" valign="top">

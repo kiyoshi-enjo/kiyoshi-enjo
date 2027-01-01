@@ -5,10 +5,10 @@
 </br></br>
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=kiyoshi-enjo&label=PROFILE%20VIEWS&color=8a2be2&style=for-the-badge" alt="Profile Views" /> <a href="https://github.com/kiyoshi-enjo?tab=followers"> <img src="https://img.shields.io/github/followers/kiyoshi-enjo?style=for-the-badge&logo=github&logoColor=00f5ff&color=0d1117&labelColor=8a2be2" alt="Followers" /> </a> <a href="https://github.com/kiyoshi-enjo?tab=repositories"> <img src="https://img.shields.io/github/stars/kiyoshi-enjo?style=for-the-badge&logo=github&logoColor=ff2ee6&color=0d1117&labelColor=8a2be2" alt="Stars" /> </a></div><br/>
+<img src="https://komarev.com/ghpvc/?username=kiyoshi-enjo&label=PROFILE%20VIEWS&color=8a2be2&style=for-the-badge" alt="Profile Views" /> <a href="https://github.com/kiyoshi-enjo?tab=followers"> <img src="https://img.shields.io/github/followers/kiyoshi-enjo?style=for-the-badge&logo=github&logoColor=00f5ff&color=0d1117&labelColor=8a2be2" alt="Followers" /> </a> <a href="https://github.com/kiyoshi-enjo?tab=repositories"> <img src="https://img.shields.io/github/stars/kiyoshi-enjo?style=for-the-badge&logo=github&logoColor=ff2ee6&color=0d1117&labelColor=8a2be2" alt="Stars" /> <img src="https://img.shields.io/badge/Open%20Source-❤️-brightgreen?style=for-the-badge" alt="Open Source Love" /> </a></div><br/>
 </p>
 
-<img src="github/" alt="Banner" width="100%" />
+
 
 ## 📌 About Me
 - I am passionate about cybersecurity and software development, with an interest in understanding digital systems, identifying security weaknesses, and building useful applications.
@@ -40,10 +40,6 @@
   </tr>
 </table>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Open%20Source-❤️-brightgreen?style=for-the-badge" alt="Open Source Love" />
-</p>
-
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
@@ -58,9 +54,6 @@
 <p align="center">
   <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=kiyoshi-enjo&theme=radical&radius=10" alt="kiyoshi-enjo's Activity Graph" />
 </p>
-<div align="center">
-  <img src="profile-3d-city.svg" alt="3D City" width="100%" />
-</div>
 
 
 ## 💻 Languages & Tools

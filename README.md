@@ -15,31 +15,37 @@
 - I am passionate about cybersecurity and software development, with an interest in understanding digital systems, identifying security weaknesses, and building useful applications.
 - I enjoy exploring technology, improving my development skills, and contributing to the open-source ecosystem.
 
-
 ## ⚡ 🧠 My Focus Areas
-
-<img width="400" height="443" alt="MdISZKemTfqGZSOBVdZPww" src="https://github.com/user-attachments/assets/82b29e35-7898-4bf1-a7cb-51943f9dffb7" />
 
 <table>
   <tr>
-    <td align="center">🛡️<br><b>Cybersecurity</b></td>
-    <td align="center">🔍<br><b>Security</b></td>
-    <td align="center">🔴<br><b>Offensive Security</b></td>
-  </tr>
-  <tr>
-    <td align="center">Vulnerability<br>Assessments</td>
-    <td align="center">Reporting &<br>Remediation Guidance</td>
-    <td align="center">Penetration Testing<br>& Red Teaming</td>
-  </tr>
-  <tr>
-    <td align="center">🌐<br><b>Frontend</b></td>
-    <td align="center">⚙️<br><b>Backend</b></td>
-    <td align="center">📱<br><b>Apps</b></td>
-  </tr>
-  <tr>
-    <td align="center">Frontend<br>Development</td>
-    <td align="center">Backend<br>Development</td>
-    <td align="center">App<br>Development</td>
+    <td width="55%" valign="top">
+      <table>
+        <tr>
+          <td align="center">🛡️<br><b>Cybersecurity</b></td>
+          <td align="center">🔍<br><b>Security</b></td>
+          <td align="center">🔴<br><b>Offensive Security</b></td>
+        </tr>
+        <tr>
+          <td align="center">Vulnerability<br>Assessments</td>
+          <td align="center">Reporting &<br>Remediation Guidance</td>
+          <td align="center">Penetration Testing<br>& Red Teaming</td>
+        </tr>
+        <tr>
+          <td align="center">🌐<br><b>Frontend</b></td>
+          <td align="center">⚙️<br><b>Backend</b></td>
+          <td align="center">📱<br><b>Apps</b></td>
+        </tr>
+        <tr>
+          <td align="center">Frontend<br>Development</td>
+          <td align="center">Backend<br>Development</td>
+          <td align="center">App<br>Development</td>
+        </tr>
+      </table>
+    </td>
+    <td width="45%" align="center" valign="top">
+      <img width="300" height="343" alt="MdISZKemTfqGZSOBVdZPww" src="https://github.com/user-attachments/assets/82b29e35-7898-4bf1-a7cb-51943f9dffb7" />
+    </td>
   </tr>
 </table>
 

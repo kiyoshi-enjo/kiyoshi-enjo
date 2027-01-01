@@ -60,6 +60,8 @@
 <p align="center">
   <img src="https://trophy.ryglcloud.net/?username=kiyoshi-enjo&theme=radical&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Kiyoshi Enjo's GitHub Trophies" />
 </p>
+<img width="400" height="711" alt="Zvk5Hwq2SFmfKmPA3YpSiQ" src="https://github.com/user-attachments/assets/d20a5999-40f7-44dc-902f-9741b1a06b99" />
+
 <p align="center">
   <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=kiyoshi-enjo&theme=radical&radius=10" alt="kiyoshi-enjo's Activity Graph" />
 </p>

@@ -5,7 +5,7 @@
 </div>
 </br>
 
-<img width="1000" height="250" alt="4iWYQdryQ8O5-d2TWxCHfQ" src="https://github.com/user-attachments/assets/16f03eda-8207-4351-b7f2-904748d24886" />
+<img width="1000" height="350" alt="4iWYQdryQ8O5-d2TWxCHfQ" src="https://github.com/user-attachments/assets/16f03eda-8207-4351-b7f2-904748d24886" />
 
 <p align="center">
 <img src="https://komarev.com/ghpvc/?username=kiyoshi-enjo&label=PROFILE%20VIEWS&color=8a2be2&style=for-the-badge" alt="Profile Views" /> <a href="https://github.com/kiyoshi-enjo?tab=followers"> <img src="https://img.shields.io/github/followers/kiyoshi-enjo?style=for-the-badge&logo=github&logoColor=00f5ff&color=0d1117&labelColor=8a2be2" alt="Followers" /> </a> <a href="https://github.com/kiyoshi-enjo?tab=repositories"> <img src="https://img.shields.io/github/stars/kiyoshi-enjo?style=for-the-badge&logo=github&logoColor=ff2ee6&color=0d1117&labelColor=8a2be2" alt="Stars" /> <img src="https://img.shields.io/badge/Open%20Source-❤️-brightgreen?style=for-the-badge" alt="Open Source Love" /> </a></div><br/>
@@ -17,9 +17,15 @@
   <tr>
     <td width="60%" valign="top">
 
-- I am passionate about cybersecurity and software development, with an interest in understanding digital systems, identifying security weaknesses, and building useful applications.
+- I am passionate about cybersecurity and software development,
 
-- I enjoy exploring technology, improving my development skills, and contributing to the open-source ecosystem.
+- with an interest in understanding digital systems,
+
+- identifying security weaknesses, and building useful applications.
+
+- I enjoy exploring technology, improving my development skills,
+
+- and contributing to the open-source ecosystem.
 
     </td>
     <td width="40%" align="center" valign="top">
@@ -110,25 +116,25 @@
 
 ## 🌐 Connect With Me
 
-<table>
+<table border="0" cellpadding="6" cellspacing="0">
   <tr>
-    <td width="25%" align="left" valign="middle">
+    <td width="32%" align="left" valign="middle">
       <p align="left">
-        <a href="https://twitter.com/Kiy">
-          <img src="https://api.iconify.design/ri/twitter-x-fill.svg?color=%23fe428e&height=68" alt="Twitter" width="68" />
+        <a href="https://twitter.com/Kiy" target="_blank">
+          <img width="88" src="https://img.shields.io/badge/X-0d1117?style=for-the-badge&logo=x&logoColor=fe428e" alt="X / Twitter" />
         </a>
         <br><br>
-        <a href="mailto:kiyoshi.enjo@automicmail.io">
-          <img src="https://api.iconify.design/mdi/gmail.svg?color=%23fe428e&height=68" alt="Gmail" width="68" />
+        <a href="mailto:kiyoshi.enjo@automicmail.io" target="_blank">
+          <img width="150" src="https://img.shields.io/badge/Gmail-0d1117?style=for-the-badge&logo=gmail&logoColor=fe428e" alt="Gmail" />
         </a>
         <br><br>
-        <a href="https://kiyoshi-portfolio.web.app/">
-          <img src="https://api.iconify.design/mdi/web.svg?color=%23fe428e&height=68" alt="Website" width="68" />
+        <a href="https://kiyoshi-portfolio.web.app/" target="_blank">
+          <img width="205" src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=firefox&logoColor=fe428e" alt="Portfolio" />
         </a>
       </p>
     </td>
-    <td width="75%" align="center" valign="middle">
-      <img width="820" height="291" alt="OMQoDGBqTLW2NTYKINq95g" src="https://github.com/user-attachments/assets/fd01e877-aa9b-49a4-ac4f-68a95f45048d" />
+    <td width="68%" align="center" valign="middle">
+      <img width="640" height="227" alt="OMQoDGBqTLW2NTYKINq95g" src="https://github.com/user-attachments/assets/fd01e877-aa9b-49a4-ac4f-68a95f45048d" />
     </td>
   </tr>
 </table>

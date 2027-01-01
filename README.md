@@ -1,13 +1,14 @@
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Penguin.png" height="30px" width="30px"> I'm Kiyoshi Enjo</h1>
-
+<div align="center">
+  
 **`ETHICAL HACKER` · `FRONTEND DEVELOPER` · `BACKEND DEVELOPER` · `FULL-STACK DEVELOPER`**
-
-</br></br>
+</div>
+</br>
+<img width="1000" height="250" alt="4iWYQdryQ8O5-d2TWxCHfQ" src="https://github.com/user-attachments/assets/16f03eda-8207-4351-b7f2-904748d24886" />
 
 <p align="center">
 <img src="https://komarev.com/ghpvc/?username=kiyoshi-enjo&label=PROFILE%20VIEWS&color=8a2be2&style=for-the-badge" alt="Profile Views" /> <a href="https://github.com/kiyoshi-enjo?tab=followers"> <img src="https://img.shields.io/github/followers/kiyoshi-enjo?style=for-the-badge&logo=github&logoColor=00f5ff&color=0d1117&labelColor=8a2be2" alt="Followers" /> </a> <a href="https://github.com/kiyoshi-enjo?tab=repositories"> <img src="https://img.shields.io/github/stars/kiyoshi-enjo?style=for-the-badge&logo=github&logoColor=ff2ee6&color=0d1117&labelColor=8a2be2" alt="Stars" /> <img src="https://img.shields.io/badge/Open%20Source-❤️-brightgreen?style=for-the-badge" alt="Open Source Love" /> </a></div><br/>
 </p>
-
 
 
 ## 📌 About Me
@@ -16,6 +17,8 @@
 
 
 ## ⚡ 🧠 My Focus Areas
+
+<img width="400" height="443" alt="MdISZKemTfqGZSOBVdZPww" src="https://github.com/user-attachments/assets/82b29e35-7898-4bf1-a7cb-51943f9dffb7" />
 
 <table>
   <tr>

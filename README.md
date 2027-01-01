@@ -99,22 +99,34 @@
 
 <br/>
 
-
 ## 🌐 Connect With Me
 
-<p align="center">
-  <a href="@Kiy">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Twitter.svg" alt="Twitter" width="40" />
-  </a>&nbsp;&nbsp;
-  <a href="mailto:kiyoshi.enjo@automicmail.io">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Gmail.svg" alt="Gmail" width="40" />
-  </a>&nbsp;&nbsp;
-  <a href="https://kiyoshi-portfolio.web.app/">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/WWW.svg" alt="Website" width="40" />
-  </a>
-</p>
+<table>
+  <tr>
+    <td width="25%" align="left" valign="middle">
+      <p align="left">
+        <a href="https://twitter.com/Kiy">
+          <img src="https://api.iconify.design/ri/twitter-x-fill.svg?color=%23fe428e&height=68" alt="Twitter" width="68" />
+        </a>
+        <br><br>
+        <a href="mailto:kiyoshi.enjo@automicmail.io">
+          <img src="https://api.iconify.design/mdi/gmail.svg?color=%23fe428e&height=68" alt="Gmail" width="68" />
+        </a>
+        <br><br>
+        <a href="https://kiyoshi-portfolio.web.app/">
+          <img src="https://api.iconify.design/mdi/web.svg?color=%23fe428e&height=68" alt="Website" width="68" />
+        </a>
+      </p>
+    </td>
+    <td width="75%" align="center" valign="middle">
+      <img width="820" height="291" alt="OMQoDGBqTLW2NTYKINq95g" src="https://github.com/user-attachments/assets/fd01e877-aa9b-49a4-ac4f-68a95f45048d" />
+    </td>
+  </tr>
+</table>
 
-<p align="center"><a href="https://kiyoshi-portfolio.web.app/coffee.html" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a></p>
+
+
+<p align="center"><a href="https://kiyoshi-portfolio.web.app/coffee.html" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a> </p>
 
 
 ##
